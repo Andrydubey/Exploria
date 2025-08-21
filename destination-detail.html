@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination Details | Exploria</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://ai-public.creatie.ai/gen_page/tailwind-custom.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.5?plugins=forms@0.5.7,typography@0.5.13,aspect-ratio@0.4.2,container-queries@0.1.1"></script>
+    <script src="https://ai-public.creatie.ai/gen_page/tailwind-config.min.js" data-color="#000000" data-border-radius="small"></script>
+    <!-- Glide.js for image carousels -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.theme.min.css">
+</head>
+<body class="font-sans bg-gray-50">
+    <header class="bg-white shadow-sm fixed w-full z-50">
+        <nav class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-10 w-auto" src="https://media-hosting.imagekit.io//4bae12a29d9e46d7/TRAVEL%20(1).jpg?Expires=1831656920&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=su07t84x7PZZvW7PmIVaCE4cfdGeeDHEHlIVZ3cSoghbfmR9Axx0Z0CggpZJkvnX3cPyaVXVZCaTw7zcVrqJkS1J3ECoOfSXyd9j~YOZqYmkpX097Z0zIPB7dY5IWreYTRdZwYlfCvK1Lj8eAo12ZpKfL1C6nWkR28sImywu0V3nUPQgJFzaUYOH3Lwk3-uvWA9mgtYe~4izErhLqazHXOj1pp8MuLWFguV1YJgAnNaFURbggtBjYG6O3XRQOE-U4eCkua9DcSXfv4KfNuZ-hpKAn7PsWTyyAHd8WHGlThTNPdwzI0YZVReeUcigfbOKEjbatw4vwU5~aQxw3gm~LA__" alt="Exploria">
+                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-8">
+                        <div class="relative group">                        
+                        <a href="index.html" class="text-gray-900 hover:text-custom px-3 py-2 text-sm font-medium">Home</a>
+                        </div>                    
+                        <div class="relative group">
+                            <button class="text-gray-900 group hover:text-custom px-3 py-2 text-sm font-medium inline-flex items-center !rounded-button">                            
+                            Group & Solo 
+                            <i class="fas fa-chevron-down ml-2 text-xs transition-transform group-hover:rotate-180"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">                            <div class="py-1">
+                                    <a href="solo.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Solo</a>
+                                    <a href="group.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Group</a>                                
+                                    
+                                </div>                        
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-custom group hover:text-custom px-3 py-2 text-sm font-medium inline-flex items-center !rounded-button">                            
+                            Destinations
+                            <i class="fas fa-chevron-down ml-2 text-xs transition-transform group-hover:rotate-180"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">                            <div class="py-1">
+                                    <a href="destinations.html?region=north" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">North India</a>
+                                    <a href="destinations.html?region=south" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">South India</a>                                
+                                    <a href="destinations.html?region=east" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">East India</a>
+                                    <a href="destinations.html?region=west" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">West India</a>
+                                    <a href="destinations.html?region=central" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Central India</a>
+                                </div>                        
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <a href="buddy.html" class="text-gray-900 hover:text-custom px-3 py-2 text-sm font-medium">Exploria Buddies</a>
+                        </div>
+                        <div class="relative group">
+                            <a href="media.html" class="text-gray-900 hover:text-custom px-3 py-2 text-sm font-medium">Media</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center auth-button-container">
+                    <button onclick="openSignInModal()" class="bg-custom text-white !rounded-button px-4 py-2 text-sm font-medium">Sign In</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-16">
+        <div id="destination-detail-container">
+            <!-- Content will be loaded dynamically -->
+            <div class="p-12 text-center">
+                <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-custom mx-auto"></div>
+                <p class="mt-4 text-gray-600">Loading destination details...</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img class="h-15 w-auto mb-4" src="https://media-hosting.imagekit.io//34a3a76ae7984c4b/TRAVEL%20(1).png?Expires=1831656743&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=TgzAZ1KaCBhQ0wSIHGbdmIYYcQgcANQcoGt7kxWOO4Ic6f2fYF5qCcIgN3cwaUGpEM5d3YbbBN9WgvrqdTIpA~UUL2DRPvyiHVanJqElLZB1NgCDya3cCGkeqiJSfd2zTG3WOkaobwgrXl7z~LScYkPXRLsoeA-l8FTjh71L6vl6arXFbsXLQK99k5RTC1PE-eeRWN9~TTnk8nEs0iuxVrLdo12NpiITh2f9GGolVfdf1irFA9BDo0Z4XZKrc37RZMjVsZTNBhQThZM76YeAsLV18d8Zx3~vIlGLlPU2swENZGt-uHZtY-C4o3qSDvDH55KDej1t38ONnu3lzzEeOA__" alt="Exploria">
+                    <p class="text-gray-400">Your trusted partner for extraordinary travel experiences.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="destinations.html" class="text-gray-400 hover:text-white">Destinations</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Travel Packages</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Customer Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Exploria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>\n    <script src="js/utils/dark-mode.js"></script>
+    <script src="js/destinations.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide"></script>
+    <script>
+        // Destinations database - for detailed information
+        const destinations = {
+            "Manali, Himachal Pradesh": {
+                name: "Manali, Himachal Pradesh",
+                region: "North India",
+                rating: 4.5,
+                reviews: 1245,
+                price: 1299,
+                description: "Nestled in the mountains of Himachal Pradesh, Manali offers breathtaking landscapes, adventure sports, and peaceful retreats.",
+                longDescription: "Manali is a high-altitude Himalayan resort town in India's northern Himachal Pradesh state. It has a reputation as a backpacking center and honeymoon destination. Set on the Beas River, it's a gateway for skiing in the Solang Valley and trekking in Parvati Valley. It's also a jumping-off point for paragliding, rafting and mountaineering in the Pir Panjal mountains, home to 4,000m-high Rohtang Pass.",
+                mainImage: "https://i.pinimg.com/originals/a7/48/fd/a748fdc0b7ef8eef4b5139fa6bc7d488.jpg",
+                images: [
+                    "https://i.pinimg.com/originals/a7/48/fd/a748fdc0b7ef8eef4b5139fa6bc7d488.jpg",
+                    "https://i.pinimg.com/originals/f1/99/e3/f199e313c019dfd441a3d0135b00b011.jpg",
+                    "https://i.pinimg.com/originals/b7/1e/3c/b71e3c6a9f5c96b7c3a9a0e0f2c28a14.jpg",
+                    "https://i.pinimg.com/originals/53/8c/cd/538ccd94f7e1ddc9f0ac3437c0ff35b3.jpg"
+                ],
+                activities: ["Skiing", "Trekking", "River Rafting", "Paragliding", "Mountain Biking"],
+                attractions: [
+                    {
+                        name: "Solang Valley",
+                        description: "A beautiful valley offering stunning views and adventure activities like parachuting, paragliding, skating, and zorbing."
+                    },
+                    {
+                        name: "Hidimba Devi Temple",
+                        description: "An ancient cave temple dedicated to Hidimbi Devi, a character from the Mahabharata."
+                    },
+                    {
+                        name: "Rohtang Pass",
+                        description: "A high mountain pass offering breathtaking views of glaciers, peaks, and valleys."
+                    },
+                    {
+                        name: "Old Manali",
+                        description: "A charming area with cafes, shops, and a laid-back vibe popular with backpackers."
+                    }
+                ],
+                bestTime: "October to June",
+                tips: [
+                    "Carry warm clothes as temperatures can drop significantly, even in summer",
+                    "Get a permit for Rohtang Pass in advance during peak season",
+                    "Book accommodations in advance during peak tourist seasons (May-June, December-January)",
+                    "Try local Himachali cuisine, especially at the dhabas on Mall Road"
+                ],
+                packages: [
+                    {
+                        name: "Weekend Getaway",
+                        duration: "3 Days / 2 Nights",
+                        price: 1299,
+                        includes: ["Hotel accommodation", "Daily breakfast", "Sightseeing tour", "Airport transfers"]
+                    },
+                    {
+                        name: "Adventure Package",
+                        duration: "5 Days / 4 Nights",
+                        price: 2499,
+                        includes: ["Hotel accommodation", "Daily breakfast and dinner", "Paragliding session", "River rafting", "Solang Valley tour", "Airport transfers"]
+                    },
+                    {
+                        name: "Honeymoon Special",
+                        duration: "6 Days / 5 Nights",
+                        price: 3299,
+                        includes: ["Luxury hotel accommodation", "All meals included", "Couple's spa treatment", "Candlelight dinner", "Sightseeing tours", "Airport transfers"]
+                    }
+                ]
+            },
+            "Varanasi, Uttar Pradesh": {
+                name: "Varanasi, Uttar Pradesh",
+                region: "North India",
+                rating: 4.0,
+                reviews: 980,
+                price: 899,
+                description: "One of the oldest living cities in the world, Varanasi is a spiritual hub with stunning ghats along the sacred Ganges River.",
+                longDescription: "Varanasi, or Banaras, is a city on the banks of the Ganges River in Uttar Pradesh, India. It's one of the world's oldest continually inhabited cities and is regarded as the spiritual capital of India. The city draws Hindu pilgrims who bathe in the Ganges River's sacred waters and perform funeral rites. Along the river's banks are over 80 ghats, steps leading down to the water where ceremonies are held.",
+                mainImage: "https://i.pinimg.com/originals/17/1c/f9/171cf93ac84e7b82abb24ba860bfa93a.jpg",
+                images: [
+                    "https://i.pinimg.com/originals/17/1c/f9/171cf93ac84e7b82abb24ba860bfa93a.jpg",
+                    "https://i.pinimg.com/originals/19/fb/bd/19fbbd8bf25f6157b76d2ac42c276cd5.jpg",
+                    "https://i.pinimg.com/originals/c8/5d/77/c85d7787c6e7322b00f1fbbfafef6b1e.jpg",
+                    "https://i.pinimg.com/originals/25/b0/8a/25b08a5a7cea5a7c1a8f6c77b0f0eb31.jpg"
+                ],
+                activities: ["Boat Ride on the Ganges", "Attending Ganga Aarti", "Temple Tours", "Cultural Walks", "Spiritual Experiences"],
+                attractions: [
+                    {
+                        name: "Dashashwamedh Ghat",
+                        description: "The main ghat in Varanasi where the spectacular Ganga Aarti ceremony takes place every evening."
+                    },
+                    {
+                        name: "Kashi Vishwanath Temple",
+                        description: "One of the most famous Hindu temples dedicated to Lord Shiva, located on the western bank of the Ganges."
+                    },
+                    {
+                        name: "Sarnath",
+                        description: "An important Buddhist pilgrimage site where Buddha gave his first sermon after attaining enlightenment."
+                    },
+                    {
+                        name: "Manikarnika Ghat",
+                        description: "The main cremation ghat where funeral pyres burn continuously, considered sacred in Hinduism."
+                    }
+                ],
+                bestTime: "October to March",
+                tips: [
+                    "Respect local customs and dress modestly, especially when visiting temples",
+                    "Watch the sunrise on the Ganges for a magical experience",
+                    "Be prepared for crowded and narrow streets in the old city",
+                    "Try the famous Banarasi paan and local street food, but choose vendors carefully"
+                ],
+                packages: [
+                    {
+                        name: "Spiritual Journey",
+                        duration: "3 Days / 2 Nights",
+                        price: 899,
+                        includes: ["Hotel accommodation", "Daily breakfast", "Boat ride on the Ganges", "Temple tour", "Ganga Aarti ceremony", "Airport transfers"]
+                    },
+                    {
+                        name: "Cultural Experience",
+                        duration: "4 Days / 3 Nights",
+                        price: 1399,
+                        includes: ["Hotel accommodation", "Daily breakfast", "Boat rides on the Ganges", "Temple tours", "Sarnath excursion", "Classical music performance", "Airport transfers"]
+                    },
+                    {
+                        name: "Comprehensive Varanasi",
+                        duration: "5 Days / 4 Nights",
+                        price: 1899,
+                        includes: ["Premium hotel accommodation", "All meals included", "Private boat rides on the Ganges", "Complete temple tour", "Sarnath excursion", "Classical music performance", "Cooking class", "Airport transfers"]
+                    }
+                ]
+            },
+            "Goa": {
+                name: "Goa",
+                region: "South India",
+                rating: 4.8,
+                reviews: 2365,
+                price: 1499,
+                description: "India's beach paradise with golden sands, vibrant nightlife, and a unique blend of Indian and Portuguese cultures.",
+                longDescription: "Goa is a state on India's southwestern coast, known for its pristine beaches, vibrant nightlife, and blend of Indian and Portuguese cultures. A former Portuguese colony, its heritage is visible in its preserved 17th-century churches and tropical spice plantations. Goa is also known for its beaches, ranging from popular stretches at Baga and Palolem to laid-back fishing villages such as Agonda.",
+                mainImage: "https://i.pinimg.com/originals/4d/81/8c/4d818c89d9bf3c78388fa570dcc070b0.jpg",
+                images: [
+                    "https://i.pinimg.com/originals/4d/81/8c/4d818c89d9bf3c78388fa570dcc070b0.jpg",
+                    "https://i.pinimg.com/originals/14/c7/99/14c799b9030ab2d9f77c386af7301291.jpg",
+                    "https://i.pinimg.com/originals/9e/c8/9a/9ec89a68d21adf24995cb92fcef10766.jpg",
+                    "https://i.pinimg.com/originals/59/dd/b0/59ddb00f6df4aaf1f56cbbbb1ca95eda.jpg"
+                ],
+                activities: ["Beach Hopping", "Water Sports", "Nightlife", "Heritage Tours", "Spice Plantation Visits"],
+                attractions: [
+                    {
+                        name: "Calangute Beach",
+                        description: "One of Goa's most popular beaches, known for its vibrant atmosphere and water sports."
+                    },
+                    {
+                        name: "Fort Aguada",
+                        description: "A well-preserved 17th-century Portuguese fort offering panoramic views of the Arabian Sea."
+                    },
+                    {
+                        name: "Basilica of Bom Jesus",
+                        description: "A UNESCO World Heritage site and one of the best examples of baroque architecture in India."
+                    },
+                    {
+                        name: "Dudhsagar Falls",
+                        description: "One of India's tallest waterfalls, located in the Bhagwan Mahavir Wildlife Sanctuary."
+                    }
+                ],
+                bestTime: "November to February",
+                tips: [
+                    "Rent a scooter for easy transportation around the state",
+                    "Visit during off-peak season (June-September) for cheaper accommodations, though expect some rainfall",
+                    "Try the local Goan cuisine, especially seafood dishes and feni (local liquor)",
+                    "North Goa is better for nightlife, while South Goa offers more peaceful beaches"
+                ],
+                packages: [
+                    {
+                        name: "Beach Getaway",
+                        duration: "4 Days / 3 Nights",
+                        price: 1499,
+                        includes: ["Resort accommodation", "Daily breakfast", "Beach transfers", "Water sports activity", "Airport transfers"]
+                    },
+                    {
+                        name: "Complete Goa Experience",
+                        duration: "6 Days / 5 Nights",
+                        price: 2499,
+                        includes: ["Beach resort accommodation", "Daily breakfast and dinner", "North and South Goa sightseeing", "Water sports package", "Spice plantation tour", "Dudhsagar waterfall excursion", "Airport transfers"]
+                    },
+                    {
+                        name: "Luxury Beach Holiday",
+                        duration: "5 Days / 4 Nights",
+                        price: 3499,
+                        includes: ["Luxury beachfront resort", "All meals included", "Private beach access", "Sunset cruise", "Spa treatment", "Heritage tour", "Airport transfers"]
+                    }
+                ]
+            }
+            // Additional destinations can be added here
+        };
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get the destination name from URL parameters
+            const urlParams = new URLSearchParams(window.location.search);
+            const destinationName = urlParams.get('destination');
+            
+            if (destinationName && destinations[destinationName]) {
+                loadDestinationDetails(destinationName);
+            } else {
+                // If no destination is found, show error message or redirect
+                document.getElementById('destination-detail-container').innerHTML = `
+                    <div class="text-center py-16">
+                        <i class="fas fa-map-marker-alt text-4xl text-custom mb-4"></i>
+                        <h2 class="text-2xl font-bold mb-2">Destination Not Found</h2>
+                        <p class="text-gray-600 mb-6">We couldn't find the destination you're looking for.</p>
+                        <a href="destinations.html" class="bg-custom text-white !rounded-button px-6 py-2 text-sm font-medium">Browse All Destinations</a>
+                    </div>
+                `;
+            }
+        });
+        
+        function loadDestinationDetails(destinationName) {
+            const destination = destinations[destinationName];
+            
+            // Update the page title
+            document.title = `${destination.name} | Exploria`;
+            
+            // Build the HTML for the destination details
+            const html = `
+                <div class="hero-section relative h-96 bg-black">
+                    <img src="${destination.mainImage}" class="w-full h-full object-cover opacity-70" alt="${destination.name}">
+                    <div class="absolute inset-0 flex flex-col justify-center px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+                        <h1 class="text-4xl font-bold text-white mb-2">${destination.name}</h1>
+                        <p class="text-white text-lg max-w-2xl">${destination.description}</p>
+                        <div class="flex items-center mt-4">
+                            <div class="flex text-yellow-400">
+                                ${generateStarRating(destination.rating)}
+                            </div>
+                            <span class="text-white ml-2">${destination.rating} (${destination.reviews} reviews)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                    <div class="flex flex-col lg:flex-row gap-8">
+                        <!-- Main Content -->
+                        <div class="lg:w-2/3">
+                            <div class="mb-8">
+                                <h2 class="text-2xl font-semibold mb-4">About ${destination.name}</h2>
+                                <p class="text-gray-700">${destination.longDescription}</p>
+                            </div>
+                            
+                            <!-- Image Gallery -->
+                            <div class="mb-12">
+                                <h2 class="text-2xl font-semibold mb-4">Gallery</h2>
+                                <div class="glide">
+                                    <div class="glide__track" data-glide-el="track">
+                                        <ul class="glide__slides">
+                                            ${destination.images.map(img => `
+                                                <li class="glide__slide">
+                                                    <img src="${img}" class="w-full h-80 object-cover rounded-lg" alt="${destination.name}">
+                                                </li>
+                                            `).join('')}
+                                        </ul>
+                                    </div>
+                                    <div class="glide__arrows" data-glide-el="controls">
+                                        <button class="glide__arrow glide__arrow--left" data-glide-dir="<">
+                                            <i class="fas fa-chevron-left"></i>
+                                        </button>
+                                        <button class="glide__arrow glide__arrow--right" data-glide-dir=">">
+                                            <i class="fas fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                    <div class="glide__bullets mt-4 flex justify-center" data-glide-el="controls[nav]">
+                                        ${destination.images.map((_, index) => `
+                                            <button class="glide__bullet mx-1" data-glide-dir="=${index}"></button>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Activities -->
+                            <div class="mb-8">
+                                <h2 class="text-2xl font-semibold mb-4">Activities</h2>
+                                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                                    ${destination.activities.map(activity => `
+                                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                                            <i class="fas fa-hiking text-custom text-2xl mb-2"></i>
+                                            <p class="text-sm font-medium">${activity}</p>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>
+                            
+                            <!-- Top Attractions -->
+                            <div class="mb-8">
+                                <h2 class="text-2xl font-semibold mb-4">Top Attractions</h2>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    ${destination.attractions.map(attraction => `
+                                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                                            <h3 class="text-lg font-semibold mb-2">${attraction.name}</h3>
+                                            <p class="text-gray-600">${attraction.description}</p>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>
+                            
+                            <!-- Travel Tips -->
+                            <div class="mb-8">
+                                <h2 class="text-2xl font-semibold mb-4">Travel Tips</h2>
+                                <div class="bg-white p-6 rounded-lg shadow-sm">
+                                    <div class="mb-4">
+                                        <p class="font-medium mb-2">Best Time to Visit:</p>
+                                        <p class="text-gray-700">${destination.bestTime}</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-medium mb-2">Insider Tips:</p>
+                                        <ul class="list-disc pl-5 text-gray-700 space-y-2">
+                                            ${destination.tips.map(tip => `<li>${tip}</li>`).join('')}
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Sidebar -->
+                        <div class="lg:w-1/3">
+                            <!-- Booking Widget -->
+                            <div class="bg-white p-6 rounded-lg shadow-sm mb-8 sticky top-24">
+                                <h3 class="text-xl font-semibold mb-4">Book Your Trip</h3>
+                                
+                                <div class="space-y-6">
+                                    <div>
+                                        <label for="package-select" class="block text-sm font-medium text-gray-700 mb-2">Select Package</label>
+                                        <select id="package-select" class="w-full border-gray-300 !rounded-button focus:border-custom focus:ring-custom">
+                                            ${destination.packages.map((pkg, index) => `
+                                                <option value="${index}">${pkg.name} - ${pkg.duration} (₹${pkg.price})</option>
+                                            `).join('')}
+                                        </select>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="check-in" class="block text-sm font-medium text-gray-700 mb-2">Check-in Date</label>
+                                        <input type="date" id="check-in" class="w-full border-gray-300 !rounded-button focus:border-custom focus:ring-custom" min="${new Date().toISOString().split('T')[0]}">
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="travelers" class="block text-sm font-medium text-gray-700 mb-2">Number of Travelers</label>
+                                        <select id="travelers" class="w-full border-gray-300 !rounded-button focus:border-custom focus:ring-custom">
+                                            <option value="1">1 Traveler</option>
+                                            <option value="2" selected>2 Travelers</option>
+                                            <option value="3">3 Travelers</option>
+                                            <option value="4">4 Travelers</option>
+                                            <option value="5">5 Travelers</option>
+                                            <option value="6">6+ Travelers</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div id="package-details">
+                                        <!-- Package details will be loaded here -->
+                                    </div>
+                                    
+                                    <div class="border-t border-gray-200 pt-4">
+                                        <div class="flex justify-between font-semibold">
+                                            <span>Total Price:</span>
+                                            <span id="total-price">₹${destination.packages[0].price}</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <button id="book-now-btn" class="w-full bg-custom text-white !rounded-button py-3 font-medium">Book Now</button>
+                                    
+                                    <p class="text-xs text-gray-500 text-center">No payment required now - Pay later</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Weather Widget -->
+                            <div class="bg-white p-6 rounded-lg shadow-sm mb-8">
+                                <h3 class="text-lg font-semibold mb-4">Current Weather</h3>
+                                <div class="flex items-center justify-center">
+                                    <i class="fas fa-sun text-yellow-500 text-4xl mr-4"></i>
+                                    <div>
+                                        <p class="text-3xl font-semibold">28°C</p>
+                                        <p class="text-gray-600">Sunny</p>
+                                    </div>
+                                </div>
+                                <div class="mt-4 pt-4 border-t border-gray-200">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-sm">Tomorrow</span>
+                                        <div class="flex items-center">
+                                            <i class="fas fa-cloud-sun text-gray-400 mr-2"></i>
+                                            <span>26°C</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-sm">Day After</span>
+                                        <div class="flex items-center">
+                                            <i class="fas fa-cloud text-gray-400 mr-2"></i>
+                                            <span>25°C</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Map Widget -->
+                            <div class="bg-white p-6 rounded-lg shadow-sm">
+                                <h3 class="text-lg font-semibold mb-4">Location</h3>
+                                <div class="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden">
+                                    <img src="https://i.pinimg.com/originals/c4/b4/92/c4b4928be576346ce1d78b0fa7dbc7ae.png" class="w-full object-cover" alt="Map">
+                                </div>
+                                <button class="w-full mt-4 bg-gray-100 text-gray-700 !rounded-button py-2 text-sm font-medium flex justify-center items-center">
+                                    <i class="fas fa-map-marker-alt mr-2 text-custom"></i> View on Map
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            // Set the HTML
+            document.getElementById('destination-detail-container').innerHTML = html;
+            
+            // Initialize the image slider
+            new Glide('.glide', {
+                type: 'carousel',
+                perView: 1,
+                gap: 0,
+                autoplay: 5000
+            }).mount();
+            
+            // Set up event listeners
+            const packageSelect = document.getElementById('package-select');
+            const travelersSelect = document.getElementById('travelers');
+            
+            updatePackageDetails(destination, 0);
+            
+            packageSelect.addEventListener('change', function() {
+                updatePackageDetails(destination, parseInt(this.value));
+                updateTotalPrice(destination, parseInt(this.value), parseInt(travelersSelect.value));
+            });
+            
+            travelersSelect.addEventListener('change', function() {
+                updateTotalPrice(destination, parseInt(packageSelect.value), parseInt(this.value));
+            });
+            
+            document.getElementById('book-now-btn').addEventListener('click', function() {
+                const packageIndex = parseInt(packageSelect.value);
+                const travelers = parseInt(travelersSelect.value);
+                const checkInDate = document.getElementById('check-in').value;
+                
+                if (!checkInDate) {
+                    alert('Please select a check-in date');
+                    return;
+                }
+                
+                const selectedPackage = destination.packages[packageIndex];
+                const totalPrice = selectedPackage.price * travelers;
+                
+                // Redirect to booking page with parameters
+                window.location.href = `booking.html?destination=${encodeURIComponent(destination.name)}&package=${encodeURIComponent(selectedPackage.name)}&price=${totalPrice}&travelers=${travelers}&date=${checkInDate}`;
+            });
+        }
+        
+        function updatePackageDetails(destination, packageIndex) {
+            const selectedPackage = destination.packages[packageIndex];
+            const packageDetailsHTML = `
+                <div class="bg-gray-50 p-4 rounded-lg">
+                    <h4 class="font-medium mb-2">${selectedPackage.name}</h4>
+                    <p class="text-sm text-gray-600 mb-2">${selectedPackage.duration}</p>
+                    <p class="text-sm font-medium mb-1">Includes:</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        ${selectedPackage.includes.map(item => `<li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i>${item}</li>`).join('')}
+                    </ul>
+                </div>
+            `;
+            
+            document.getElementById('package-details').innerHTML = packageDetailsHTML;
+        }
+        
+        function updateTotalPrice(destination, packageIndex, travelers) {
+            const selectedPackage = destination.packages[packageIndex];
+            const totalPrice = selectedPackage.price * travelers;
+            
+            document.getElementById('total-price').textContent = `₹${totalPrice}`;
+        }
+        
+        function generateStarRating(rating) {
+            let starsHTML = '';
+            const fullStars = Math.floor(rating);
+            const halfStar = rating % 1 >= 0.5;
+            
+            for (let i = 1; i <= 5; i++) {
+                if (i <= fullStars) {
+                    starsHTML += '<i class="fas fa-star"></i>';
+                } else if (i === fullStars + 1 && halfStar) {
+                    starsHTML += '<i class="fas fa-star-half-alt"></i>';
+                } else {
+                    starsHTML += '<i class="far fa-star"></i>';
+                }
+            }
+            
+            return starsHTML;
+        }
+    </script>
+</body>
+</html>
+
+

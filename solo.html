@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <title>Solo Travel | Exploria</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://ai-public.creatie.ai/gen_page/tailwind-custom.css" rel="stylesheet">    <link href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.core.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.theme.min.css" rel="stylesheet">    
+    <link href="css/styles.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.5?plugins=forms@0.5.7,typography@0.5.13,aspect-ratio@0.4.2,container-queries@0.1.1"></script>
+    <script src="https://ai-public.creatie.ai/gen_page/tailwind-config.min.js" data-color="#000000" data-border-radius="small"></script>
+</head>
+<body class="font-['Plus_Jakarta_Sans'] bg-gray-50">
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center">                        <img class="h-8 w-auto" src="https://media-hosting.imagekit.io//4bae12a29d9e46d7/TRAVEL%20(1).jpg?Expires=1831656920&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=su07t84x7PZZvW7PmIVaCE4cfdGeeDHEHlIVZ3cSoghbfmR9Axx0Z0CggpZJkvnX3cPyaVXVZCaTw7zcVrqJkS1J3ECoOfSXyd9j~YOZqYmkpX097Z0zIPB7dY5IWreYTRdZwYlfCvK1Lj8eAo12ZpKfL1C6nWkR28sImywu0V3nUPQgJFzaUYOH3Lwk3-uvWA9mgtYe~4izErhLqazHXOj1pp8MuLWFguV1YJgAnNaFURbggtBjYG6O3XRQOE-U4eCkua9DcSXfv4KfNuZ-hpKAn7PsWTyyAHd8WHGlThTNPdwzI0YZVReeUcigfbOKEjbatw4vwU5~aQxw3gm~LA__" alt="Exploria">                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                        <a href="#" class="border-custom text-custom inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Solo Travel</a>
+                        <a href="group.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Group Travel</a>
+                        <a href="index.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Home</a>
+                        <a href="buddy.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Exploria Buddies</a>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center auth-button-container">
+                    <button onclick="openSignInModal()" class="bg-custom text-white !rounded-button px-4 py-2 text-sm font-medium hover:bg-custom/90">Sign In</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="relative overflow-hidden bg-white">            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">                    <div>
+                        <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 leading-tight mb-6">
+                            <span class="block">Discover the World,</span>
+                            <span class="block text-custom">One Journey at a Time</span></h1>                        <p class="text-lg text-gray-600 mb-8">Plan unforgettable group adventures with your friends and family. Experience the joy of shared discoveries and create lasting bonds.</p>                        <button onclick="window.location.href='booking.html?type=solo'" class="bg-custom text-white !rounded-button px-8 py-4 text-lg font-semibold hover:bg-custom/90 inline-flex items-center">                            <span>Plan Your Solo Trip</span>
+                            <i class="fas fa-arrow-right ml-2"></i>                        </button>
+                    </div>
+                    <div class="relative">
+                        <img src="https://static.wixstatic.com/media/nsplsh_0d6e40157d6f4e0aa07c2c10881fe78d~mv2.jpg/v1/fill/w_980,h_654,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/nsplsh_0d6e40157d6f4e0aa07c2c10881fe78d~mv2.jpg" class="w-full h-auto object-cover rounded-3xl" alt="Group Travel">                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-solo" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">                
+                <div class="text-center">
+                    <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Why Travel Solo?</h2>                    
+                    <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">Discover the transformative power of solo travel</p>               
+                 </div>
+
+                <div class="mt-20 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+                    <div class="bg-white rounded-lg shadow-sm p-8 hover:shadow-md transition-shadow">                       
+                         <div class="text-custom mb-4">
+                            <i class="fas fa-feather-alt text-3xl"></i>
+                        </div>                        
+                        <h3 class="text-xl font-bold text-gray-900">Freedom & Flexibility</h3>
+                        <p class="mt-4 text-gray-500">Create your own schedule and explore at your own pace without compromise.</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-sm p-8 hover:shadow-md transition-shadow">                       
+                        <div class="text-custom mb-4">
+                            <i class="fas fa-seedling text-3xl"></i>
+                        </div>                        
+                        <h3 class="text-xl font-bold text-gray-900">Personal Growth</h3>
+                        <p class="mt-4 text-gray-500">Challenge yourself, build confidence, and discover your true potential.</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-sm p-8 hover:shadow-md transition-shadow">                        
+                        <div class="text-custom mb-4">
+                            <i class="fas fa-users text-3xl"></i>
+                        </div>                        
+                        <h3 class="text-xl font-bold text-gray-900">New Friendships</h3>
+                        <p class="mt-4 text-gray-500">Connect with fellow travelers and locals from around the world.</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-sm p-8 hover:shadow-md transition-shadow">                        
+                        <div class="text-custom mb-4">
+                            <i class="fas fa-compass text-3xl"></i>
+                        </div>                        
+                        <h3 class="text-xl font-bold text-gray-900">Self-Discovery</h3>
+                        <p class="mt-4 text-gray-500">Learn about yourself through unique experiences and perspectives.</p>
+                    </div>
+                </div>
+            </div>        
+        </section>
+
+        <section class="bg-white py-16">            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Perfect Group Destinations</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group relative rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">                        <img src="https://i.pinimg.com/1200x/27/72/58/2772584e328628c59dc4dca1aaf946b4.jpg" class="w-full h-64 object-cover" alt="Beach Resort">                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-0 p-6 text-white">                            <h3 class="text-xl font-semibold mb-2">Hampi, Karnataka</h3>
+                        <p class="text-sm mb-2">Perfect for groups of 6-12</p>
+                        <p class="text-sm">From $899/person</p>
+                    </div>                    </div>
+                <div class="group relative rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">                        <img src="https://i.pinimg.com/1200x/9c/4f/2c/9c4f2c33ff9079e7abafca99a53668ae.jpg" class="w-full h-64 object-cover" alt="Mountain Lodge">                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-0 p-6 text-white">                            <h3 class="text-xl font-semibold mb-2">Udaipur, Rajasthan</h3>
+                        <p class="text-sm mb-2">Perfect for groups of 8-16</p>
+                        <p class="text-sm">From $1,299/person</p>
+                    </div>                    </div>
+                <div class="group relative rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">                        <img src="https://i.pinimg.com/1200x/ab/a3/69/aba3697f0b41e2b82238b43b77e3eca6.jpg" class="w-full h-64 object-cover" alt="City Escape">                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <div class="absolute bottom-0 p-6 text-white">                            <h3 class="text-xl font-semibold mb-2">Gokarna, Karnataka</h3>
+                        <p class="text-sm mb-2">Perfect for groups of 4-8</p>
+                        <p class="text-sm">From $1,099/person</p>
+                    </div>                    </div>
+            </div>
+        </div>
+    </section>
+
+        <section id="safety" class="py-24 bg-white">            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-16">Safety First</h2>
+                <div class="grid grid-cols-2 gap-12">
+                    <div>
+                        <div class="bg-gray-50 p-8 rounded-lg mb-8">                            
+                            <h3 class="text-xl font-semibold mb-6">Essential Safety Tips</h3>
+                            <ul class="space-y-4">                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-custom mt-1 mr-3"></i>
+                                    <span>Research your destination thoroughly before departure</span>
+                                </li>                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-custom mt-1 mr-3"></i>
+                                    <span>Keep emergency contacts easily accessible</span>
+                                </li>                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-custom mt-1 mr-3"></i>
+                                    <span>Share your itinerary with trusted friends or family</span>
+                                </li>                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-custom mt-1 mr-3"></i>
+                                    <span>Stay aware of your surroundings at all times</span>
+                                </li>                            
+                            </ul>
+                        </div>
+                        <button class="bg-custom text-white px-6 py-3 !rounded-button">                            
+                            Download Safety Guide
+                            <i class="fas fa-download ml-2"></i>
+                        </button>                    
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h3 class="text-xl font-semibold mb-6">Emergency Resources</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-medium mb-2">24/7 Support Hotline</h4>
+                                <p class="text-custom">+1 (888) 123-4567</p>
+                            </div>                            
+                            <div>
+                                <h4 class="font-medium mb-2">Travel Insurance</h4>
+                                <p>Comprehensive coverage for solo travelers</p>
+                            </div>
+                            <div>
+                                <h4 class="font-medium mb-2">Local Emergency Numbers</h4>
+                                <p>Access to emergency services worldwide</p>
+                            </div>                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="budget" class="py-24 bg-gray-50">            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center mb-16">Budget Planning</h2>
+                <div class="grid grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-sm">
+                        <div class="flex justify-between items-center mb-6">                            
+                            <h3 class="text-xl font-semibold">Budget</h3>
+                            <span class="text-2xl font-bold text-custom">$</span>
+                        </div>
+                        <ul class="space-y-4 mb-8">                            
+                            <li class="flex justify-between">
+                                <span>Hostels</span>
+                                <span>$20-30/night</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Local Food</span>
+                                <span>$10-15/meal</span>
+                            </li>
+                            <li class="flex justify-between">                                
+                                <span>Transportation</span>
+                                <span>$5-10/day</span>
+                            </li>                        
+                        </ul>
+                        <button class="w-full bg-gray-100 text-gray-800 px-4 py-2 !rounded-button hover:bg-gray-200" onclick="selectPlan('budget')">Select Plan</button>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm">
+                        <div class="flex justify-between items-center mb-6">                            
+                            <h3 class="text-xl font-semibold">Comfort</h3>
+                            <span class="text-2xl font-bold text-custom">$$</span>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex justify-between">                                
+                                <span>Hotels</span>
+                                <span>$80-120/night</span>
+                            </li>                            
+                            <li class="flex justify-between">
+                                <span>Restaurants</span>
+                                <span>$20-30/meal</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Transportation</span>
+                                <span>$15-25/day</span>
+                            </li>
+                        </ul>                        
+                        <button class="w-full bg-custom text-white px-4 py-2 !rounded-button hover:bg-custom/90" onclick="selectPlan('comfort')">Select Plan</button>                    
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm">
+                        <div class="flex justify-between items-center mb-6">                            
+                            <h3 class="text-xl font-semibold">Luxury</h3>
+                            <span class="text-2xl font-bold text-custom">$$$</span>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex justify-between">                                
+                                <span>Luxury Hotels</span>
+                                <span>$200+/night</span>
+                            </li>                            
+                            <li class="flex justify-between">
+                                <span>Fine Dining</span>
+                                <span>$50+/meal</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Private Transport</span>
+                                <span>$50+/day</span>
+                            </li>
+                        </ul>                        
+                        <button class="w-full bg-gray-100 text-gray-800 px-4 py-2 !rounded-button hover:bg-gray-200" onclick="selectPlan('luxury')">Select Plan</button>                    
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Traveler Stories</h2>
+                    <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">Real experiences from our solo travel community</p>
+                </div>
+                <div class="mt-20 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                    <div class="bg-white rounded-lg shadow-sm p-8">
+                        <div class="flex items-center">
+                            <img class="h-12 w-12 rounded-full" src="https://i.pinimg.com/736x/53/b3/f2/53b3f26a1574371f66ce251289dec79f.jpg" alt="Sarah">
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Sarah Mitchell</h4>
+                                <p class="text-sm text-gray-500">Japan, 2 weeks</p>
+                            </div>
+                        </div>
+                        <p class="mt-6 text-gray-600">"An incredible journey of self-discovery. The cultural immersion and kind locals made my solo trip to Japan unforgettable."</p>
+                        <div class="mt-4 flex items-center">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                    </div>
+        
+                    <div class="bg-white rounded-lg shadow-sm p-8">
+                        <div class="flex items-center">
+                            <img class="h-12 w-12 rounded-full" src="https://i.pinimg.com/1200x/22/b4/45/22b44585ea3e341e1b1cb1b4bde78268.jpg" alt="Michael">
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Michael Torres</h4>
+                                <p class="text-sm text-gray-500">Portugal, 10 days</p>
+                            </div>
+                        </div>
+                        <p class="mt-6 text-gray-600">"The perfect mix of history, culture, and modern charm. Met amazing people and felt completely safe throughout my journey."</p>
+                        <div class="mt-4 flex items-center">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                    </div>
+        
+                    <div class="bg-white rounded-lg shadow-sm p-8">
+                        <div class="flex items-center">
+                            <img class="h-12 w-12 rounded-full" src="https://i.pinimg.com/1200x/06/7f/09/067f09f035f96e86a5e1206b05df158c.jpg" alt="Nidhi">
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Nidhi</h4>
+                                <p class="text-sm text-gray-500">Jaipur, 3 weeks</p>
+                            </div>
+                        </div>
+                        <p class="mt-6 text-gray-600">"From hiking trails to city exploration, every day was an adventure. The support from Exploria made it all seamless."</p>
+                        <div class="mt-4 flex items-center">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+        <section class="py-16">
+            <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-custom rounded-lg text-white p-12">
+                    <div class="max-w-3xl mx-auto text-center">
+                        <h2 class="text-3xl font-bold mb-6">Join Our Travel Community</h2>
+                        <p class="text-lg mb-8">Subscribe to receive exclusive travel tips, destination inspiration, and special offers.</p>
+                        <form class="flex gap-4 max-w-md mx-auto">
+                            <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-2 !rounded-button border-0 focus:ring-2 focus:ring-white/50">
+                            <button type="submit" class="bg-white text-custom !rounded-button px-6 py-2 font-medium">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img class="h-15 w-auto mb-4" src="https://media-hosting.imagekit.io//34a3a76ae7984c4b/TRAVEL%20(1).png?Expires=1831656743&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=TgzAZ1KaCBhQ0wSIHGbdmIYYcQgcANQcoGt7kxWOO4Ic6f2fYF5qCcIgN3cwaUGpEM5d3YbbBN9WgvrqdTIpA~UUL2DRPvyiHVanJqElLZB1NgCDya3cCGkeqiJSfd2zTG3WOkaobwgrXl7z~LScYkPXRLsoeA-l8FTjh71L6vl6arXFbsXLQK99k5RTC1PE-eeRWN9~TTnk8nEs0iuxVrLdo12NpiITh2f9GGolVfdf1irFA9BDo0Z4XZKrc37RZMjVsZTNBhQThZM76YeAsLV18d8Zx3~vIlGLlPU2swENZGt-uHZtY-C4o3qSDvDH55KDej1t38ONnu3lzzEeOA__" alt="Exploria">
+                    <p class="text-gray-400">Your trusted partner for extraordinary travel experiences.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Destinations</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Travel Packages</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Customer Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Exploria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/glide.min.js"></script>
+    <script>
+        new Glide('.glide', {
+            type: 'carousel',
+            perView: 3,
+            gap: 30,
+            breakpoints: {
+                1024: {
+                    perView: 2
+                },
+                640: {
+                    perView: 1
+                }
+            }
+        }).mount()
+        
+        function selectPlan(plan) {
+            // Get the user state
+            const user = JSON.parse(localStorage.getItem('exploriaUser'));
+            if (!user || !user.isLoggedIn) {
+                openSignInModal();
+                return;
+            }
+            
+            // Redirect to booking page with plan parameter
+            window.location.href = `booking.html?type=solo&accommodation=${plan}`;
+        }
+    </script>
+    <script src="js/main.js"></script>\n    <script src="js/utils/dark-mode.js"></script>
+</body>
+</html>
+

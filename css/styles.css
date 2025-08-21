@@ -1,0 +1,81 @@
+/* Exploria - Main CSS file */
+
+/* Import base styles */
+@import url('base/reset.css');
+
+/* Import layout components */
+@import url('layout/header.css');
+@import url('layout/footer.css');
+
+/* Import UI components */
+@import url('components/buttons.css');
+@import url('components/modals.css');
+
+/* Import page-specific styles */
+@import url('pages/home.css');
+@import url('pages/destinations.css');
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-primary, #000000);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Media query for mobile responsiveness */
+@media (max-width: 640px) {
+    .mobile-menu {
+        display: block;
+    }
+    
+    .desktop-menu {
+        display: none;
+    }
+}
+
+/* Override Tailwind for consistency */
+.custom-shadow {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.btn-hover:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Toast notification styles */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 1rem;
+    background: white;
+    color: #333;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: none;
+    z-index: 1000;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

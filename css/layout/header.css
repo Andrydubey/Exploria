@@ -1,0 +1,15 @@
+/* Header styles */
+header.bg-white {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Mobile menu */
+.mobile-nav {
+    display: none;
+}
+
+@media (max-width: 640px) {
+    .mobile-nav {
+        display: block;
+    }
+}

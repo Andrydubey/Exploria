@@ -1,0 +1,6 @@
+/* Home page specific styles */
+.hero-section {
+    height: 600px;
+    background-position: center;
+    background-size: cover;
+}

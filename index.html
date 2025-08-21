@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploria - Your Adventure Starts Here</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://ai-public.creatie.ai/gen_page/tailwind-custom.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.core.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/css/glide.theme.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.6.0/glide.min.js"></script>
+    <script src="https://cdn.tailwindcss.com/3.4.5?plugins=forms@0.5.7,typography@0.5.13,aspect-ratio@0.4.2,container-queries@0.1.1"></script>
+    <script src="https://ai-public.creatie.ai/gen_page/tailwind-config.min.js" data-color="#000000" data-border-radius="small"></script>
+</head>
+<body class="font-sans">
+    <header class="bg-white shadow-sm fixed w-full z-50">
+        <nav class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-10 w-auto" src="https://media-hosting.imagekit.io//4bae12a29d9e46d7/TRAVEL%20(1).jpg?Expires=1831656920&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=su07t84x7PZZvW7PmIVaCE4cfdGeeDHEHlIVZ3cSoghbfmR9Axx0Z0CggpZJkvnX3cPyaVXVZCaTw7zcVrqJkS1J3ECoOfSXyd9j~YOZqYmkpX097Z0zIPB7dY5IWreYTRdZwYlfCvK1Lj8eAo12ZpKfL1C6nWkR28sImywu0V3nUPQgJFzaUYOH3Lwk3-uvWA9mgtYe~4izErhLqazHXOj1pp8MuLWFguV1YJgAnNaFURbggtBjYG6O3XRQOE-U4eCkua9DcSXfv4KfNuZ-hpKAn7PsWTyyAHd8WHGlThTNPdwzI0YZVReeUcigfbOKEjbatw4vwU5~aQxw3gm~LA__" alt="Exploria">
+                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-8">
+                        <div class="relative group">                        
+                        <a href="index.html" class="text-gray-900 hover:text-custom px-3 py-2 text-sm font-medium">Home</a>
+                        </div>                    
+                        <div class="relative group">
+                            <button class="text-gray-900 group hover:text-custom px-3 py-2 text-sm font-medium inline-flex items-center !rounded-button">                            
+                            Group & Solo 
+                            <i class="fas fa-chevron-down ml-2 text-xs transition-transform group-hover:rotate-180"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">                            <div class="py-1">
+                                    <a href="solo.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Solo</a>
+                                    <a href="group.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Group</a>                                
+                                    
+                                </div>                        
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-gray-900 group hover:text-custom px-3 py-2 text-sm font-medium inline-flex items-center !rounded-button">                            
+                            Destinations
+                            <i class="fas fa-chevron-down ml-2 text-xs transition-transform group-hover:rotate-180"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">                            <div class="py-1">
+                                    <a href="destinations.html?region=north" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">North India</a>
+                                    <a href="destinations.html?region=south" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">South India</a>                                
+                                    <a href="destinations.html?region=east" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">East India</a>
+                                    <a href="destinations.html?region=west" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">West India</a>
+                                    <a href="destinations.html?region=central" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Central India</a>
+                                    <a href="destinations.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">All Destinations</a>
+                                </div>                        
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-gray-900 group hover:text-custom px-3 py-2 text-sm font-medium inline-flex items-center !rounded-button">                            
+                            Local Highlight 
+                            <i class="fas fa-chevron-down ml-2 text-xs transition-transform group-hover:rotate-180"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">                            <div class="py-1">
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Local Events</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Festivals Calendar</a>                        
+                                </div>                        
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-gray-900 group hover:text-custom px-3 py-2 text-sm font-medium inline-flex items-center !rounded-button">                            
+                            Exploria Buddies 
+                            <i class="fas fa-chevron-down ml-2 text-xs transition-transform group-hover:rotate-180"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">                            <div class="py-1">
+                                    <a href="buddy.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Find Travel Buddies</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Community Stories</a> 
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Solo to Group</a>                              
+                                    <a href="chat.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Travel Chat Rooms</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Meetups & Events</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Ask & Answer </a>
+                                    <a href="media.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Photo & Video Shares</a>
+                                    
+                                </div>                        
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <a href="#" class="text-gray-900 hover:text-custom px-3 py-2 text-sm font-medium">Blogs</a>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="flex items-center auth-button-container">
+                    <button onclick="openSignInModal()" class="bg-custom text-white !rounded-button px-4 py-2 text-sm font-medium">Sign In</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-16">
+        <section class="relative h-[600px] overflow-hidden">
+            <div class="glide">
+                <div class="glide__track" data-glide-el="track">
+                    <ul class="glide__slides">
+                        <li class="glide__slide">
+                            <img src="https://i.pinimg.com/originals/ca/89/15/ca8915430251c7f79407329679764df5.jpg" alt="Mountain landscape">
+                        </li>
+                        <li class="glide__slide">
+                            <img src="https://i.pinimg.com/originals/00/5d/4a/005d4aa9d5483f9d75e5bcb44049b253.jpg" alt="Beach paradise">
+                        </li>
+                    </ul>
+                </div>
+                <div class="glide__bullets absolute bottom-4 w-full flex justify-center gap-2" data-glide-el="controls[nav]">
+                    <button class="glide__bullet" data-glide-dir="=0"></button>
+                    <button class="glide__bullet" data-glide-dir="=1"></button>
+                </div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-black/50 to-transparent flex items-center">
+                <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h1 class="text-5xl font-bold text-white mb-6">Your Journey Begins Here</h1>
+                    <p class="text-xl text-white mb-8 max-w-2xl">Discover extraordinary destinations and create unforgettable memories with Exploria's personalized travel experiences.</p>
+                    <button class="bg-custom text-white !rounded-button px-8 py-4 text-lg font-medium">Start Your Adventure</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-gray-50">
+            <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-gray-900 mb-8">Popular Travel Styles</h2>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8"> <!-- Updated grid to 4 columns -->
+                    <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                        <img src="https://www.muchbetteradventures.com/magazine/content/images/2020/01/02173633/GettyImages-944543546-1.jpg" alt="Solo Travel">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Solo Travel</h3>
+                            <p class="text-gray-600 mb-4">Embark on a journey of self-discovery with our curated solo travel experiences.</p>
+                            <a href="solo.html" class="text-custom font-medium !rounded-button border border-custom px-4 py-2 inline-block">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                        <img src="https://th.bing.com/th/id/OIP.9UO4j52G7oWqm576ADfFwAHaEv?rs=1&pid=ImgDetMain" alt="Group Travel">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Group Adventures</h3>
+                            <p class="text-gray-600 mb-4">Create lasting memories with friends or join our community trips.</p>
+                            <a href="group.html" class="text-custom font-medium !rounded-button border border-custom px-4 py-2 inline-block">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                        <img src="https://th.bing.com/th/id/OIP.uBGw8QjNsBzCcCzx4IPqKwHaE7?w=626&h=417&rs=1&pid=ImgDetMain" alt="Luxury Travel">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Luxury Escapes</h3>
+                            <p class="text-gray-600 mb-4">Indulge in premium experiences with our luxury travel packages.</p>
+                            <a href="#" class="text-custom font-medium !rounded-button border border-custom px-4 py-2 inline-block">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                        <img src="https://d39l2hkdp2esp1.cloudfront.net/img/photo/131158/131158_00_2x.jpg?20170906120313" alt="Adventure Travel">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Exploria Buddies</h3>
+                            <p class="text-gray-600 mb-4">Connect with like-minded travelers and create unforgettable memories with Exploria Buddy.</p>
+                            <a href="buddy.html" class="text-custom font-medium !rounded-button border border-custom px-4 py-2 inline-block">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="py-16">
+            <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-gray-900 mb-8">Smart Travel Tools</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <i class="fas fa-robot text-custom text-2xl mb-4"></i>
+                        <h3 class="text-lg font-semibold mb-2">Virtual Assistant</h3>
+                        <p class="text-gray-600">24/7 AI-powered travel recommendations and support.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <i class="fas fa-bicycle text-custom text-2xl mb-4"></i>
+                        <h3 class="text-lg font-semibold mb-2">Equipment Rental</h3>
+                        <p class="text-gray-600">Conveniently rent cameras, bikes, and more for all your needs.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <i class="fas fa-suitcase text-custom text-2xl mb-4"></i>
+                        <h3 class="text-lg font-semibold mb-2">Packing Assistant</h3>
+                        <p class="text-gray-600">Smart packing lists based on your destination and duration.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <i class="fas fa-map-marked-alt text-custom text-2xl mb-4"></i>
+                        <h3 class="text-lg font-semibold mb-2">Trip Planner</h3>
+                        <p class="text-gray-600">Customize your perfect itinerary with local insights.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-gray-50">
+            <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between mb-8">
+                    <h2 class="text-3xl font-bold text-gray-900">Trending Destinations</h2>
+                    <a href="destinations.html" class="text-custom font-medium">View All</a>
+                </div>
+                <div id="trending-destinations" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Trending destinations will be loaded here via JavaScript -->
+                    <div class="animate-pulse">
+                        <div class="bg-gray-200 h-72 rounded-lg w-full"></div>
+                    </div>
+                    <div class="animate-pulse">
+                        <div class="bg-gray-200 h-72 rounded-lg w-full"></div>
+                    </div>
+                    <div class="animate-pulse">
+                        <div class="bg-gray-200 h-72 rounded-lg w-full"></div>
+                    </div>
+                    <div class="animate-pulse">
+                        <div class="bg-gray-200 h-72 rounded-lg w-full"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16">
+            <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between mb-8">
+                    <h2 class="text-3xl font-bold text-gray-900">Featured Destinations</h2>
+                    <a href="destinations.html" class="text-custom font-medium">View All</a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                        <img src="https://i.redd.it/4xdg3hnem1251.jpg" class="w-full h-48 object-cover" alt="Jaipur">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Jaipur, India</h3>
+                            <p class="text-gray-600 mb-4">Experience traditional culture and modern innovation.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-bold text-custom">From $1,299</span>
+                                <button class="bg-custom text-white !rounded-button px-4 py-2 book-now-btn" data-destination="Jaipur, India" data-type="solo" data-price="$1,299">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                        <img src="https://th.bing.com/th/id/OIP.qJyLVjUYBdHY_PnXXXmQUAHaFj?rs=1&pid=ImgDetMain" class="w-full h-48 object-cover" alt="Varansi">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Varansi, India</h3>
+                            <p class="text-gray-600 mb-4">Discover Mediterranean charm and stunning sunrise.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-bold text-custom">From $1,499</span>
+                                <button class="bg-custom text-white !rounded-button px-4 py-2 book-now-btn" data-destination="Varansi, India" data-type="solo" data-price="$1,499">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                        <img src="https://th.bing.com/th/id/OIP.n7NHrFmNIiB6NK7s0EXxEwHaE_?rs=1&pid=ImgDetMain" class="w-full h-48 object-cover" alt="Nashik">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Nashik, India</h3>
+                            <p class="text-gray-600 mb-4">Explore ancient wonders and breathtaking landscapes.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-bold text-custom">From $1,799</span>
+                                <button class="bg-custom text-white !rounded-button px-4 py-2 book-now-btn" data-destination="Nashik, India" data-type="solo" data-price="$1,799">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16">
+            <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-custom rounded-lg text-white p-12">
+                    <div class="max-w-3xl mx-auto text-center">
+                        <h2 class="text-3xl font-bold mb-6">Join Our Travel Community</h2>
+                        <p class="text-lg mb-8">Subscribe to receive exclusive travel tips, destination inspiration, and special offers.</p>
+                        <form class="flex gap-4 max-w-md mx-auto">
+                            <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-2 !rounded-button border-0 focus:ring-2 focus:ring-white/50">
+                            <button type="submit" class="bg-white text-custom !rounded-button px-6 py-2 font-medium">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img class="h-15 w-auto mb-4" src="https://media-hosting.imagekit.io//34a3a76ae7984c4b/TRAVEL%20(1).png?Expires=1831656743&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=TgzAZ1KaCBhQ0wSIHGbdmIYYcQgcANQcoGt7kxWOO4Ic6f2fYF5qCcIgN3cwaUGpEM5d3YbbBN9WgvrqdTIpA~UUL2DRPvyiHVanJqElLZB1NgCDya3cCGkeqiJSfd2zTG3WOkaobwgrXl7z~LScYkPXRLsoeA-l8FTjh71L6vl6arXFbsXLQK99k5RTC1PE-eeRWN9~TTnk8nEs0iuxVrLdo12NpiITh2f9GGolVfdf1irFA9BDo0Z4XZKrc37RZMjVsZTNBhQThZM76YeAsLV18d8Zx3~vIlGLlPU2swENZGt-uHZtY-C4o3qSDvDH55KDej1t38ONnu3lzzEeOA__" alt="Exploria">
+                    <p class="text-gray-400">Your trusted partner for extraordinary travel experiences.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Destinations</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Travel Packages</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Customer Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Exploria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        new Glide('.glide', {
+            type: 'carousel',
+            autoplay: 5000,
+            animationDuration: 800,
+            gap: 0,
+            perView: 1
+        }).mount()
+    </script>
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/destinations.js"></script>
+</body>
+</html>

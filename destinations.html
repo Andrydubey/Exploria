@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Exploria</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://ai-public.creatie.ai/gen_page/tailwind-custom.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.5?plugins=forms@0.5.7,typography@0.5.13,aspect-ratio@0.4.2,container-queries@0.1.1"></script>
+    <script src="https://ai-public.creatie.ai/gen_page/tailwind-config.min.js" data-color="#000000" data-border-radius="small"></script>
+</head>
+<body class="font-sans bg-gray-50">
+    <header class="bg-white shadow-sm fixed w-full z-50">
+        <nav class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-10 w-auto" src="https://media-hosting.imagekit.io//4bae12a29d9e46d7/TRAVEL%20(1).jpg?Expires=1831656920&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=su07t84x7PZZvW7PmIVaCE4cfdGeeDHEHlIVZ3cSoghbfmR9Axx0Z0CggpZJkvnX3cPyaVXVZCaTw7zcVrqJkS1J3ECoOfSXyd9j~YOZqYmkpX097Z0zIPB7dY5IWreYTRdZwYlfCvK1Lj8eAo12ZpKfL1C6nWkR28sImywu0V3nUPQgJFzaUYOH3Lwk3-uvWA9mgtYe~4izErhLqazHXOj1pp8MuLWFguV1YJgAnNaFURbggtBjYG6O3XRQOE-U4eCkua9DcSXfv4KfNuZ-hpKAn7PsWTyyAHd8WHGlThTNPdwzI0YZVReeUcigfbOKEjbatw4vwU5~aQxw3gm~LA__" alt="Exploria">
+                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-8">
+                        <div class="relative group">                        
+                        <a href="index.html" class="text-gray-900 hover:text-custom px-3 py-2 text-sm font-medium">Home</a>
+                        </div>                    
+                        <div class="relative group">
+                            <button class="text-gray-900 group hover:text-custom px-3 py-2 text-sm font-medium inline-flex items-center !rounded-button">                            
+                            Group & Solo 
+                            <i class="fas fa-chevron-down ml-2 text-xs transition-transform group-hover:rotate-180"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">                            <div class="py-1">
+                                    <a href="solo.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Solo</a>
+                                    <a href="group.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Group</a>                                
+                                    
+                                </div>                        
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <button class="text-custom group hover:text-custom px-3 py-2 text-sm font-medium inline-flex items-center !rounded-button">                            
+                            Destinations
+                            <i class="fas fa-chevron-down ml-2 text-xs transition-transform group-hover:rotate-180"></i>
+                            </button>
+                            <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">                            <div class="py-1">
+                                    <a href="destinations.html?region=north" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">North India</a>
+                                    <a href="destinations.html?region=south" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">South India</a>                                
+                                    <a href="destinations.html?region=east" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">East India</a>
+                                    <a href="destinations.html?region=west" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">West India</a>
+                                    <a href="destinations.html?region=central" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Central India</a>
+                                </div>                        
+                            </div>
+                        </div>
+                        <div class="relative group">
+                            <a href="buddy.html" class="text-gray-900 hover:text-custom px-3 py-2 text-sm font-medium">Exploria Buddies</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center auth-button-container">
+                    <button onclick="openSignInModal()" class="bg-custom text-white !rounded-button px-4 py-2 text-sm font-medium">Sign In</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-16">
+        <section class="bg-custom text-white py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-3xl font-bold mb-4" id="destination-title">Explore India</h1>
+                <p class="max-w-3xl" id="destination-description">Discover the incredible diversity of India, from snow-capped mountains to pristine beaches, ancient temples to bustling markets.</p>
+            </div>
+        </section>
+        
+        <section class="py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row gap-8">
+                    <!-- Filters Sidebar -->
+                    <div class="w-full md:w-1/4">
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <h2 class="text-lg font-semibold mb-4">Filters</h2>
+                            
+                            <div class="space-y-6">
+                                <div>
+                                    <h3 class="text-sm font-medium text-gray-700 mb-2">Experiences</h3>
+                                    <div class="space-y-2">
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="experience" value="adventure">
+                                            <span class="ml-2 text-sm">Adventure</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="experience" value="culture">
+                                            <span class="ml-2 text-sm">Cultural</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="experience" value="nature">
+                                            <span class="ml-2 text-sm">Nature</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="experience" value="religious">
+                                            <span class="ml-2 text-sm">Religious</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="experience" value="beach">
+                                            <span class="ml-2 text-sm">Beach</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <h3 class="text-sm font-medium text-gray-700 mb-2">Budget Range</h3>
+                                    <div class="space-y-2">
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="budget" value="budget">
+                                            <span class="ml-2 text-sm">Budget Friendly</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="budget" value="mid">
+                                            <span class="ml-2 text-sm">Mid Range</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="budget" value="luxury">
+                                            <span class="ml-2 text-sm">Luxury</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <h3 class="text-sm font-medium text-gray-700 mb-2">Best Time to Visit</h3>
+                                    <div class="space-y-2">
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="season" value="summer">
+                                            <span class="ml-2 text-sm">Summer (Mar-Jun)</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="season" value="monsoon">
+                                            <span class="ml-2 text-sm">Monsoon (Jul-Sep)</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="text-custom focus:ring-custom rounded" name="season" value="winter">
+                                            <span class="ml-2 text-sm">Winter (Oct-Feb)</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <button id="apply-filters" class="w-full bg-custom text-white !rounded-button py-2 text-sm font-medium">Apply Filters</button>
+                                    <button id="clear-filters" class="w-full mt-2 bg-gray-100 text-gray-700 !rounded-button py-2 text-sm font-medium">Clear All</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destinations Grid -->
+                    <div class="w-full md:w-3/4">
+                        <div class="flex justify-between mb-6 items-center">
+                            <h2 class="text-xl font-semibold">Popular Destinations</h2>
+                            <div class="flex items-center">
+                                <label for="sort-by" class="text-sm mr-2">Sort by:</label>
+                                <select id="sort-by" class="!rounded-button border-gray-300 text-sm focus:border-custom focus:ring-custom">
+                                    <option value="popular">Popularity</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="rating">Rating</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div id="destinations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <!-- North India Destinations -->
+                            <div class="destination-card bg-white rounded-lg shadow-sm overflow-hidden region-north experience-adventure experience-culture budget-mid season-winter">
+                                <img src="https://i.pinimg.com/originals/a7/48/fd/a748fdc0b7ef8eef4b5139fa6bc7d488.jpg" class="w-full h-48 object-cover" alt="Manali">
+                                <div class="p-4">
+                                    <h3 class="text-lg font-semibold mb-1">Manali, Himachal Pradesh</h3>
+                                    <div class="flex items-center mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                        </div>
+                                        <span class="text-xs text-gray-500 ml-1">4.5 (1245 reviews)</span>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mb-3">Nestled in the mountains of Himachal Pradesh, Manali offers breathtaking landscapes, adventure sports, and peaceful retreats.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-custom font-semibold">From Rs.1,299</span>
+                                        <button class="bg-custom text-white !rounded-button px-4 py-2 text-sm" onclick="bookDestination('Manali, Himachal Pradesh', 1299)">Explore</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="destination-card bg-white rounded-lg shadow-sm overflow-hidden region-north experience-religious experience-culture budget-budget season-winter">
+                                <img src="https://i.pinimg.com/originals/17/1c/f9/171cf93ac84e7b82abb24ba860bfa93a.jpg" class="w-full h-48 object-cover" alt="Varanasi">
+                                <div class="p-4">
+                                    <h3 class="text-lg font-semibold mb-1">Varanasi, Uttar Pradesh</h3>
+                                    <div class="flex items-center mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="far fa-star"></i>
+                                        </div>
+                                        <span class="text-xs text-gray-500 ml-1">4.0 (980 reviews)</span>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mb-3">One of the oldest living cities in the world, Varanasi is a spiritual hub with stunning ghats along the sacred Ganges River.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-custom font-semibold">From Rs.899</span>
+                                        <button class="bg-custom text-white !rounded-button px-4 py-2 text-sm" onclick="bookDestination('Varanasi, Uttar Pradesh', 899)">Explore</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- South India Destinations -->
+                            <div class="destination-card bg-white rounded-lg shadow-sm overflow-hidden region-south experience-beach experience-nature budget-mid season-winter">
+                                <img src="https://i.pinimg.com/originals/4d/81/8c/4d818c89d9bf3c78388fa570dcc070b0.jpg" class="w-full h-48 object-cover" alt="Goa">
+                                <div class="p-4">
+                                    <h3 class="text-lg font-semibold mb-1">Goa</h3>
+                                    <div class="flex items-center mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                        <span class="text-xs text-gray-500 ml-1">4.8 (2365 reviews)</span>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mb-3">India's beach paradise with golden sands, vibrant nightlife, and a unique blend of Indian and Portuguese cultures.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-custom font-semibold">From Rs.1,499</span>
+                                        <button class="bg-custom text-white !rounded-button px-4 py-2 text-sm" onclick="bookDestination('Goa', 1499)">Explore</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- West India Destinations -->
+                            <div class="destination-card bg-white rounded-lg shadow-sm overflow-hidden region-west experience-culture experience-adventure budget-luxury season-winter">
+                                <img src="https://i.pinimg.com/originals/9a/9f/df/9a9fdf5cf0b5f98b51aa0ea2c647ca65.jpg" class="w-full h-48 object-cover" alt="Jaipur">
+                                <div class="p-4">
+                                    <h3 class="text-lg font-semibold mb-1">Jaipur, Rajasthan</h3>
+                                    <div class="flex items-center mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                        </div>
+                                        <span class="text-xs text-gray-500 ml-1">4.6 (1890 reviews)</span>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mb-3">The Pink City with majestic palaces, vibrant bazaars, and rich Rajasthani heritage that transports you to royal eras.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-custom font-semibold">From Rs.1,799</span>
+                                        <button class="bg-custom text-white !rounded-button px-4 py-2 text-sm" onclick="bookDestination('Jaipur, Rajasthan', 1799)">Explore</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- East India Destinations -->
+                            <div class="destination-card bg-white rounded-lg shadow-sm overflow-hidden region-east experience-nature experience-culture budget-budget season-winter">
+                                <img src="https://i.pinimg.com/originals/01/84/5c/01845c3d5a9f8cbedda3d3ca6fd4851a.jpg" class="w-full h-48 object-cover" alt="Darjeeling">
+                                <div class="p-4">
+                                    <h3 class="text-lg font-semibold mb-1">Darjeeling, West Bengal</h3>
+                                    <div class="flex items-center mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="far fa-star"></i>
+                                        </div>
+                                        <span class="text-xs text-gray-500 ml-1">4.2 (1120 reviews)</span>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mb-3">Famous for its tea plantations, panoramic views of the Himalayas, and the charming Darjeeling Himalayan Railway.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-custom font-semibold">From Rs.1,199</span>
+                                        <button class="bg-custom text-white !rounded-button px-4 py-2 text-sm" onclick="bookDestination('Darjeeling, West Bengal', 1199)">Explore</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Central India Destinations -->
+                            <div class="destination-card bg-white rounded-lg shadow-sm overflow-hidden region-central experience-adventure experience-nature budget-mid season-winter">
+                                <img src="https://i.pinimg.com/originals/1c/bb/38/1cbb3862a6e40a88df7b1dd59f6f0abb.jpg" class="w-full h-48 object-cover" alt="Khajuraho">
+                                <div class="p-4">
+                                    <h3 class="text-lg font-semibold mb-1">Khajuraho, Madhya Pradesh</h3>
+                                    <div class="flex items-center mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="far fa-star"></i>
+                                        </div>
+                                        <span class="text-xs text-gray-500 ml-1">4.1 (875 reviews)</span>
+                                    </div>
+                                    <p class="text-sm text-gray-600 mb-3">Home to stunning UNESCO-listed temples with intricate carvings that depict various facets of life in ancient India.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-custom font-semibold">From Rs.1,299</span>
+                                        <button class="bg-custom text-white !rounded-button px-4 py-2 text-sm" onclick="bookDestination('Khajuraho, Madhya Pradesh', 1299)">Explore</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img class="h-15 w-auto mb-4" src="https://media-hosting.imagekit.io//34a3a76ae7984c4b/TRAVEL%20(1).png?Expires=1831656743&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=TgzAZ1KaCBhQ0wSIHGbdmIYYcQgcANQcoGt7kxWOO4Ic6f2fYF5qCcIgN3cwaUGpEM5d3YbbBN9WgvrqdTIpA~UUL2DRPvyiHVanJqElLZB1NgCDya3cCGkeqiJSfd2zTG3WOkaobwgrXl7z~LScYkPXRLsoeA-l8FTjh71L6vl6arXFbsXLQK99k5RTC1PE-eeRWN9~TTnk8nEs0iuxVrLdo12NpiITh2f9GGolVfdf1irFA9BDo0Z4XZKrc37RZMjVsZTNBhQThZM76YeAsLV18d8Zx3~vIlGLlPU2swENZGt-uHZtY-C4o3qSDvDH55KDej1t38ONnu3lzzEeOA__" alt="Exploria">
+                    <p class="text-gray-400">Your trusted partner for extraordinary travel experiences.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Destinations</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Travel Packages</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Customer Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Exploria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>\n    <script src="js/utils/dark-mode.js"></script>
+    <script src="js/destinations.js"></script>
+    <script>
+        // The destinations.js file handles all functionality for this page
+        function bookDestination(destination, price) {
+            window.location.href = `booking.html?destination=${encodeURIComponent(destination)}&price=${price}`;
+        }
+    </script>
+</body>
+</html>
+
+
